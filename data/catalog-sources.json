@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "refresh": "00:00 UTC",
+  "solure": "https://raw.githubusercontent.com/vexsyx/Solure/main/data/solure-data.json",
+  "fish": "https://raw.githubusercontent.com/vexsyx/Solure/main/data/fish-data.json",
+  "shared": {
+    "item-data.json": "https://raw.githubusercontent.com/vexsyx/OysterDetector/main/data/item-data.json",
+    "gear-data.json": "https://raw.githubusercontent.com/vexsyx/OysterDetector/main/data/gear-data.json",
+    "bs-data.json": "https://raw.githubusercontent.com/vexsyx/OysterDetector/main/data/bs-data.json",
+    "biome-data.json": "https://raw.githubusercontent.com/vexsyx/OysterDetector/main/data/biome-data.json",
+    "aura-data.json": "https://raw.githubusercontent.com/vexsyx/OysterDetector/main/data/aura-data.json",
+    "merchant-data.json": "https://raw.githubusercontent.com/vexsyx/OysterDetector/main/data/merchant-data.json",
+    "rank-data.json": "https://raw.githubusercontent.com/vexsyx/OysterDetector/main/data/rank-data.json",
+    "asset-data.json": "https://raw.githubusercontent.com/vexsyx/OysterDetector/main/data/asset-data.json",
+    "current-event.txt": "https://raw.githubusercontent.com/vexsyx/OysterDetector/main/data/current-event.txt",
+    "send-all.json": "https://raw.githubusercontent.com/vexsyx/MetaDetector/refs/heads/main/data/send-all.json"
+  }
+}

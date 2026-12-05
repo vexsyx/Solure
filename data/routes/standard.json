@@ -1,0 +1,139 @@
+{
+  "format": "solure-path",
+  "schema_version": 2,
+  "name": "Main island • standard speed",
+  "author": "cresqnt",
+  "locks": {
+    "editing": false,
+    "author": true
+  },
+  "steps": [
+    {
+      "id": "da2e3bd177aa405986bdc2b8c5275f71",
+      "type": "keys",
+      "label": "",
+      "enabled": true,
+      "keys": [
+        "w",
+        "a"
+      ],
+      "seconds": 6.74,
+      "repeat": 1
+    },
+    {
+      "id": "bbd2ac3db9614730921345531b969802",
+      "type": "keys",
+      "label": "",
+      "enabled": true,
+      "keys": [
+        "w"
+      ],
+      "seconds": 0.16,
+      "repeat": 1
+    },
+    {
+      "id": "35a7f2ab174e4df5adf348c4bc6741c3",
+      "type": "keys",
+      "label": "",
+      "enabled": true,
+      "keys": [
+        "w",
+        "d"
+      ],
+      "seconds": 0.56,
+      "repeat": 1
+    },
+    {
+      "id": "27c261634a504f328238d90f4c3bb6c5",
+      "type": "keys",
+      "label": "",
+      "enabled": true,
+      "keys": [
+        "w"
+      ],
+      "seconds": 2.1,
+      "repeat": 1
+    },
+    {
+      "id": "bfa29f89e0554845ae45b3fd818876d4",
+      "type": "keys",
+      "label": "",
+      "enabled": true,
+      "keys": [
+        "w",
+        "a"
+      ],
+      "seconds": 0.65,
+      "repeat": 1
+    },
+    {
+      "id": "ecba6dd276f04545b5df9037af899172",
+      "type": "keys",
+      "label": "",
+      "enabled": true,
+      "keys": [
+        "w"
+      ],
+      "seconds": 0.06,
+      "repeat": 1
+    },
+    {
+      "id": "step_1795666256445_0.6033209796262083",
+      "type": "wait",
+      "label": "",
+      "enabled": true,
+      "keys": [],
+      "seconds": 0.22,
+      "repeat": 1
+    },
+    {
+      "id": "2466b9e4d691496a88638aebd65607b5",
+      "type": "limbo",
+      "label": "Limbo Fishing · face a wall",
+      "enabled": true
+    },
+    {
+      "id": "5256a734e38140fdb4a504bf77980143",
+      "type": "wait",
+      "label": "",
+      "enabled": true,
+      "keys": [],
+      "seconds": 0.22,
+      "repeat": 1
+    },
+    {
+      "id": "4799ac5395c24c5fb9d55a269cd7e92d",
+      "type": "keys",
+      "label": "",
+      "enabled": true,
+      "keys": [
+        "d"
+      ],
+      "seconds": 1.03,
+      "repeat": 1
+    },
+    {
+      "id": "4f1880138cd548039c05e4b9d24beab2",
+      "type": "keys",
+      "label": "",
+      "enabled": true,
+      "keys": [
+        "w",
+        "d"
+      ],
+      "seconds": 3.27,
+      "repeat": 1
+    },
+    {
+      "id": "1263a604c4404b39869ce794316336d3",
+      "type": "keys",
+      "label": "",
+      "enabled": true,
+      "keys": [
+        "w"
+      ],
+      "seconds": 1.43,
+      "repeat": 1
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "vip": [
+    {
+      "type": "keys",
+      "keys": [
+        "a",
+        "w"
+      ],
+      "seconds": 4.984,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "w"
+      ],
+      "seconds": 0.294,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.178,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "d"
+      ],
+      "seconds": 0.035,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "d",
+        "s"
+      ],
+      "seconds": 0.021,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "d"
+      ],
+      "seconds": 0.252,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "d",
+        "w"
+      ],
+      "seconds": 0.095,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "w"
+      ],
+      "seconds": 1.111,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "a",
+        "w"
+      ],
+      "seconds": 0.963,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "w"
+      ],
+      "seconds": 0.195,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.263,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "s"
+      ],
+      "seconds": 0.193,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.169,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "d"
+      ],
+      "seconds": 0.191,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.166,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "space"
+      ],
+      "seconds": 0.04,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "space",
+        "w"
+      ],
+      "seconds": 0.239,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "w"
+      ],
+      "seconds": 0.107,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.168,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "a"
+      ],
+      "seconds": 0.578,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "a",
+        "space"
+      ],
+      "seconds": 0.216,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "a"
+      ],
+      "seconds": 0.346,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.324,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "w"
+      ],
+      "seconds": 0.45,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "space",
+        "w"
+      ],
+      "seconds": 0.239,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "w"
+      ],
+      "seconds": 0.745,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.185,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "space"
+      ],
+      "seconds": 0.126,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "d",
+        "space"
+      ],
+      "seconds": 0.046,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "d"
+      ],
+      "seconds": 0.176,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.307,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "space"
+      ],
+      "seconds": 0.1,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "d",
+        "space"
+      ],
+      "seconds": 0.078,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "d"
+      ],
+      "seconds": 0.499,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.277,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "s"
+      ],
+      "seconds": 0.165,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 1.199,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "e"
+      ],
+      "seconds": 0.141,
+      "label": ""
+    }
+  ],
+  "standard": [
+    {
+      "type": "keys",
+      "keys": [
+        "a",
+        "w"
+      ],
+      "seconds": 6.668,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "w"
+      ],
+      "seconds": 0.032,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "d",
+        "w"
+      ],
+      "seconds": 0.557,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "w"
+      ],
+      "seconds": 1.492,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "a",
+        "w"
+      ],
+      "seconds": 1.051,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "w"
+      ],
+      "seconds": 0.36,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.336,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "s"
+      ],
+      "seconds": 0.258,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.157,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "space"
+      ],
+      "seconds": 0.121,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "a",
+        "space"
+      ],
+      "seconds": 0.099,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "a"
+      ],
+      "seconds": 0.515,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "a",
+        "space"
+      ],
+      "seconds": 0.203,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "a"
+      ],
+      "seconds": 0.735,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.099,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "w"
+      ],
+      "seconds": 2.866,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.047,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "d"
+      ],
+      "seconds": 0.1,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "d",
+        "space"
+      ],
+      "seconds": 0.198,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "d"
+      ],
+      "seconds": 0.973,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.191,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "s"
+      ],
+      "seconds": 0.862,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [],
+      "seconds": 0.766,
+      "label": ""
+    },
+    {
+      "type": "keys",
+      "keys": [
+        "e"
+      ],
+      "seconds": 0.121,
+      "label": ""
+    }
+  ]
+}

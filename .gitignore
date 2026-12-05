@@ -1,0 +1,10 @@
+*.exe
+*.zip
+*.7z
+.env*
+*.log
+Thumbs.db
+.DS_Store
+
+# Runtime icon pack distributed alongside public resources.
+!assets/lucide-icons-*.zip

@@ -1,0 +1,50 @@
+[
+  {
+    "role": "Developer",
+    "name": "vex",
+    "description": "Developer of Solure and all of its features.\nPlease support me on Ko-Fi if you want continued updates to my projects!",
+    "asset": "vex.png",
+    "links": {
+      "Ko-fi": "https://ko-fi.com/vexsyx",
+      "GitHub": "https://github.com/vexsyx",
+      "Website": "https://vexsys.site",
+      "Discord": "https://discord.com/users/1018875765565177976"
+    }
+  },
+  {
+    "role": "Pathing",
+    "name": "FishScope",
+    "description": "Solure uses the default FishScope pathing.",
+    "asset": "fishscope.png",
+    "links": {
+      "GitHub": "https://github.com/cresqnt-sys/FishScope-Macro"
+    }
+  },
+  {
+    "role": "Community",
+    "name": "Sol's Sniper",
+    "description": "The BEST server ever, you should totally join!",
+    "asset": "sols_sniper.webp",
+    "links": {
+      "Discord": "https://discord.gg/RPcPUp47YD"
+    }
+  },
+  {
+    "role": "Tester",
+    "name": "catlover545",
+    "description": "You'll get your credit after you be useful.",
+    "asset": "catlover545.webp",
+    "links": {
+      "Discord": "https://discord.com/users/1407822972722352282"
+    }
+  },
+  {
+    "role": "Tester",
+    "name": "noobi.rng",
+    "description": "You'll get your credit after you be useful.",
+    "asset": "noobi.rng.webp",
+    "links": {
+      "Discord": "https://discord.com/users/889182558905069609"
+    }
+  }
+]

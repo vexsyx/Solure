@@ -1,0 +1,2 @@
+assets/** -text
+data/*.json text eol=lf

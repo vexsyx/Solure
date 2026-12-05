@@ -1,0 +1,35 @@
+SOLURE END USER LICENSE AGREEMENT
+Version 1.1 — Effective November 6, 2026
+
+Read this agreement before using Solure. You must actively accept this agreement and the Solure Privacy Policy in the app. If you decline either document, Solure will not start.
+
+1. License
+Solure is licensed, not sold. Vex grants you a limited, personal, non-exclusive, non-transferable license to run the official Solure application for its intended fishing macro functions.
+You must be at least 13 years old to use Solure. If you are 13–17, your parent or legal guardian must review and agree to this agreement on your behalf. By accepting, you confirm that these conditions are met.
+
+2. Ownership and restrictions
+Solure, its code, artwork, and branding remain the developer's property or are used with permission. Except where applicable law gives you a right that cannot be waived, you may not copy, resell, redistribute, decompile, reverse engineer, remove technical protections from, or publish modified builds of Solure without written permission. You may not remove attribution or branding.
+
+3. Game and account responsibility
+Solure sends mouse and keyboard input to Roblox and reads the visible game window to automate fishing. Roblox may change its game rules, client behavior, or enforcement practices. You are responsible for deciding whether to use Solure and for complying with Roblox's terms and any other applicable rules. The developer does not guarantee that use of the macro is permitted or that an account will avoid warnings, restrictions, suspension, or termination. You bear the risk of lost access, virtual items, or currency arising from use of the macro.
+
+4. Online features and third parties
+Solure may contact GitHub for fish data, artwork, and update information; the Solure WebSocket service for device registration, access checks, and security signals; and Discord when you choose to link an account or configure a webhook. Discord linking and webhook delivery use third-party services under their own terms. The Privacy Policy describes the associated data flows. Remote features may be unavailable or changed without notice.
+
+5. Your configuration and conduct
+You are responsible for your route settings, webhook destinations, and use of the software. Do not use Solure to harm other people, services, or systems. Keep webhook URLs private; anyone with a webhook URL may be able to post to that destination.
+
+6. Updates and changes
+Updates may change or discontinue features. A material change to this agreement or the Privacy Policy will require you to review and accept the changed text before using the updated app.
+
+7. Disclaimer
+To the maximum extent permitted by law, Solure is provided "as is" and "as available", without promises that it will operate without interruption, detect every fish, complete every sell cycle, or remain compatible with Roblox or third-party services.
+
+8. Limitation of liability
+To the maximum extent permitted by law, the developer is not liable for indirect, incidental, special, consequential, or punitive damages, or for loss of data, access, virtual items, currency, profits, or use arising from Solure. Nothing in this agreement limits rights or remedies that applicable law does not permit to be limited.
+
+9. Termination
+Your license ends if you materially violate this agreement. Access may also be restricted for a device, a linked Discord account, or a specific application. You may stop using Solure at any time by closing and uninstalling it.
+
+10. Contact
+For questions or permission requests, contact the developer through the Sol's Sniper Discord: https://discord.gg/RPcPUp47YD
