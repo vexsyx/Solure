@@ -1,7 +1,7 @@
 {
-  "schema_version": 1,
-  "url": "https://raw.githubusercontent.com/vexsyx/Solure/main/assets/lucide-icons-ba93e021514b.zip",
-  "sha256": "ba93e021514b8a4782a699b0f4ae018fc1ecfaf541c245a12f1a3dfda1020e86",
+  "schema_version": 2,
+  "base_url": "https://raw.githubusercontent.com/vexsyx/Solure/main/assets/lucide-icons/",
+  "sha256": "f180a962e87a1ff511cb72f254fb0bc2c3399f93bf44c31b78b517e265f89e51",
   "files": {
     "arrow-left.svg": "c5f4b88076108eb1a0d95336e1aa7e7bb1419a3a92af96f6247d88cd3456f933",
     "arrow-right.svg": "288397fdb73bb4f783cf9eabb726ff47357df1d4e3f1201dd748090579f108b9",

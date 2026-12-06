@@ -8,3 +8,10 @@ Thumbs.db
 
 # Runtime icon pack distributed alongside public resources.
 !assets/lucide-icons-*.zip
+
+installer/
+assets/ui/
+*.qml
+*.pem
+*.key
+output/

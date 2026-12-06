@@ -3,11 +3,9 @@
   <h1>Solure</h1>
   <p>Fishing automation and biome, aura, and merchant detection for Sol’s RNG.</p>
 
-  [![Release](https://img.shields.io/github/v/release/vexsyx/Solure?style=flat-square&color=258bca&label=Latest)](https://github.com/vexsyx/Solure/releases/latest)
-  [![Downloads](https://img.shields.io/github/downloads/vexsyx/Solure/total?style=flat-square&color=258bca)](https://github.com/vexsyx/Solure/releases)
   ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-258bca?style=flat-square)
 
-  **[Website](https://solure.vexsys.site) · [Downloads](https://github.com/vexsyx/Solure/releases) · [Support](https://discord.gg/solsniper)**
+  **[Website](https://solure.vexsys.site) · [Components](https://github.com/vexsyx/Solure/releases) · [Support](https://discord.gg/solsniper)**
 </div>
 
 ## What’s included
@@ -24,8 +22,8 @@
 
 ## Getting started
 
-1. Download **Solure.exe** from a [release](https://github.com/vexsyx/Solure/releases). Component archives are downloaded by the app; you don’t need to extract them yourself.
-2. Open Solure and review the agreements. On first launch, the loading screen downloads the OCR runtime and app assets. Updates download changed component versions automatically.
+1. Use the private testing build you were given. Versions below **1.0.0** are distributed through the private file host, not GitHub. Component archives are downloaded by the app; you don’t need to extract them yourself.
+2. Open Solure and review the agreements. On first launch, the loading screen downloads the OCR runtime and required artwork. Artwork and icons come directly from this repository; only changed files are downloaded.
 3. Open Sol’s RNG. Choose the fishing route and the modes you want on Overview. Review the camera-alignment guide before using a route.
 4. Configure selling and other automation as needed. If you want notifications, add your Discord webhook under Webhooks and test it.
 5. Press **Start Solure**, or use your configured start hotkey. You can enable fishing, detection, or both.
@@ -45,14 +43,14 @@ Rules can be imported and exported individually or together. A rule stops when i
 
 ## Discord controls
 
-Link Discord in the app, enable Remote Controls, and use **Add commands to Discord**. `/panel` lets you choose a linked computer and control it. `/security` configures optional authenticator protection. Your computer must have Solure open for commands that operate the app; fishing and detection can be stopped.
+Link Discord in the app and enable Remote Controls. Linking adds the commands to your Discord account. `/panel` lets you choose a linked computer and control it. `/security` configures optional authenticator protection. Your computer must have Solure open for commands that operate the app; fishing and detection can be stopped.
 
 Server administrators can configure their own server’s notification settings. They cannot use those settings to issue remote commands to your computer.
 
 ## Settings and troubleshooting
 
 - Settings, logs, diagnostics, and downloaded components are stored in `%APPDATA%\Solure`.
-- OCR and asset packs are verified against the app’s pinned SHA-256 checksums before installation. Valid cached packs work without downloading again. Recognition runs locally.
+- OCR archives and artwork files are checked against SHA-256 indexes before use. Verified cached files remain available offline. Recognition runs locally.
 - If a route, menu, or purchase fails, export the session log from **Logs** and include your app version and relevant diagnostics when asking for [support](https://discord.gg/solsniper).
 - If the app pauses after physical input, use the input notice to resume or stop fishing. Its timer resumes fishing automatically if you don’t choose a button.
 
@@ -60,7 +58,9 @@ Server administrators can configure their own server’s notification settings. 
 
 Solure is **closed source**. This repository contains release downloads, documentation, and public assets. Use of the app is governed by its [EULA](EULA.txt) and [Privacy Policy](PRIVACY.md).
 
-Component-only releases are marked as prereleases and contain the downloadable runtime packs, not an app update.
+Component-only releases contain third-party runtimes, not an app update. App builds below **1.0.0** are private testing versions. After private testing, Windows releases will use the per-user installer with automatic updates, Start menu shortcuts, and an uninstaller. No system Python installation is needed.
+
+The app verifies component archives using the checksums in [runtime-manifest.json](runtime-manifest.json).
 
 The OCR component uses [PaddleOCR-json](https://github.com/hiroi-sora/PaddleOCR-json) and [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR). Third-party notices accompany the component package. Default route credits and other contributors are listed in the app.
 
@@ -70,7 +70,7 @@ Made by [vex](https://vexsys.site). If you’d like to support development: [Ko-
 
 ## Data and assets
 
-Solure's [fish catalog](data/fish-data.json), [icons and artwork](assets), and [runtime icon pack](assets/lucide-icons.json) are hosted here. The app downloads and caches resources locally. Keep file names stable when updating an asset.
+Solure's [fish catalog](data/fish-data.json), [icons and artwork](assets), and [icon index](assets/lucide-icons.json) are hosted here. The app downloads individual files directly from the assets folder and caches them locally. Assets and data are checked daily at 00:00 UTC. Keep file names stable and update the generated resource index when artwork changes; no asset release archive is required.
 
 Shared biome, aura, merchant, gear, and item catalogs remain in [OysterDetector](https://github.com/vexsyx/OysterDetector). Solure does not move those files.
 
