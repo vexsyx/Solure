@@ -1,0 +1,75 @@
+{
+  "schema_version": 2,
+  "revision": "2026-12-07.3",
+  "enabled": true,
+  "order": [
+    "curruptaine",
+    "eternal-flame",
+    "feather-vial",
+    "hour-glass",
+    "icicle",
+    "null",
+    "piece-of-star",
+    "rainy-bottle",
+    "stella-s-star",
+    "void-coin",
+    "wind-essence"
+  ],
+  "materials": {
+    "curruptaine": {
+      "name": "Curruptaine",
+      "points": 18,
+      "border_color": "#4C3EFF"
+    },
+    "eternal-flame": {
+      "name": "Eternal Flame",
+      "points": 13,
+      "border_color": "#FF2A00"
+    },
+    "feather-vial": {
+      "name": "Feather Vial",
+      "points": 16,
+      "border_color": "#FFFF7C"
+    },
+    "hour-glass": {
+      "name": "Hour Glass",
+      "points": 7,
+      "border_color": "#FFEF87"
+    },
+    "icicle": {
+      "name": "Icicle",
+      "points": 1,
+      "border_color": "#BDFFFF"
+    },
+    "null": {
+      "name": "NULL?",
+      "points": 27,
+      "border_color": "#000000"
+    },
+    "piece-of-star": {
+      "name": "Piece of Star",
+      "points": 15,
+      "border_color": "#FFEB84"
+    },
+    "rainy-bottle": {
+      "name": "Rainy Bottle",
+      "points": 1,
+      "border_color": "#2E3236"
+    },
+    "stella-s-star": {
+      "name": "Stella's Star",
+      "points": 3,
+      "border_color": "#F5FFB0"
+    },
+    "void-coin": {
+      "name": "Void Coin",
+      "points": 250,
+      "border_color": "#9B49FF"
+    },
+    "wind-essence": {
+      "name": "Wind Essence",
+      "points": 1,
+      "border_color": "#78B3FF"
+    }
+  }
+}

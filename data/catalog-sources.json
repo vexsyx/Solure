@@ -14,5 +14,8 @@
     "asset-data.json": "https://raw.githubusercontent.com/vexsyx/OysterDetector/main/data/asset-data.json",
     "current-event.txt": "https://raw.githubusercontent.com/vexsyx/OysterDetector/main/data/current-event.txt",
     "send-all.json": "https://raw.githubusercontent.com/vexsyx/MetaDetector/refs/heads/main/data/send-all.json"
-  }
+  },
+  "merchant_stock": "https://raw.githubusercontent.com/vexsyx/Solure/main/data/merchant-stock-data.json",
+  "jester_exchanges": "https://raw.githubusercontent.com/vexsyx/Solure/main/data/jester-exchange-data.json",
+  "feature_controls": "https://raw.githubusercontent.com/vexsyx/Solure/main/data/remotes.json"
 }

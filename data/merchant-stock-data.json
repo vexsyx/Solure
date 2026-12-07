@@ -1,0 +1,199 @@
+{
+  "schema_version": 2,
+  "revision": "2026-12-07.1",
+  "merchants": {
+    "mari": {
+      "currency": "coins",
+      "groups": {
+        "Potions": {
+          "lucky-potion-common": {
+            "name": "Lucky Potion",
+            "price": 1000,
+            "stock": 25,
+            "rarity": "Common"
+          },
+          "lucky-potion-l": {
+            "name": "Lucky Potion L",
+            "price": 2000,
+            "stock": 10
+          },
+          "lucky-potion-xl": {
+            "name": "Lucky Potion XL",
+            "price": 4000,
+            "stock": 5
+          },
+          "speed-potion": {
+            "name": "Speed Potion",
+            "price": 2000,
+            "stock": 25,
+            "rarity": "Uncommon"
+          },
+          "speed-potion-l": {
+            "name": "Speed Potion L",
+            "price": 4000,
+            "stock": 10
+          },
+          "speed-potion-xl": {
+            "name": "Speed Potion XL",
+            "price": 8000,
+            "stock": 10,
+            "rarity": "Rare"
+          },
+          "mixed-potion": {
+            "name": "Mixed Potion",
+            "price": 3000,
+            "stock": 25
+          },
+          "fortune-spoid-i": {
+            "name": "Fortune Spoid I",
+            "price": 4000,
+            "stock": 4
+          },
+          "fortune-spoid-ii": {
+            "name": "Fortune Spoid II",
+            "price": 6000,
+            "stock": 4
+          },
+          "fortune-spoid-iii": {
+            "name": "Fortune Spoid III",
+            "price": 8000,
+            "stock": 1
+          }
+        },
+        "Items": {
+          "gear-a": {
+            "name": "Gear A",
+            "price": 10000,
+            "stock": 1
+          },
+          "gear-b": {
+            "name": "Gear B",
+            "price": 10000,
+            "stock": 1
+          },
+          "lucky-penny": {
+            "name": "Lucky Penny",
+            "price": 77777,
+            "stock": 3,
+            "rarity": "Legendary"
+          },
+          "void-coin": {
+            "name": "Void Coin",
+            "price": 500000,
+            "stock": 2
+          }
+        }
+      }
+    },
+    "jester": {
+      "currency": "points",
+      "groups": {
+        "Potions": {
+          "lucky-potion": {
+            "name": "Lucky Potion",
+            "price": 1,
+            "stock": 45,
+            "rarity": "Common"
+          },
+          "speed-potion": {
+            "name": "Speed Potion",
+            "price": 2,
+            "stock": 45,
+            "rarity": "Uncommon"
+          },
+          "random-potion-sack": {
+            "name": "Random Potion Sack",
+            "price": 10,
+            "stock": 10
+          },
+          "strange-potion-i": {
+            "name": "Strange Potion I",
+            "price": 15,
+            "stock": 25
+          },
+          "strange-potion-ii": {
+            "name": "Strange Potion II",
+            "price": 25,
+            "stock": 25
+          },
+          "oblivion-potion": {
+            "name": "Oblivion Potion",
+            "price": 5,
+            "stock": 1,
+            "rarity": "Mythical",
+            "currency": "void_coins"
+          },
+          "potion-of-bound": {
+            "name": "Potion of Bound",
+            "price": 500,
+            "stock": 1
+          },
+          "heavenly-potion": {
+            "name": "Heavenly Potion",
+            "price": 1000,
+            "stock": 1
+          }
+        },
+        "Items": {
+          "stella-s-star": {
+            "name": "Stella's Star",
+            "price": 5,
+            "stock": 1
+          },
+          "stella-s-candle": {
+            "name": "Stella's Candle",
+            "price": 50,
+            "stock": 5
+          },
+          "merchant-tracker": {
+            "name": "Merchant Tracker",
+            "price": 1000,
+            "stock": 1
+          }
+        },
+        "Runes": {
+          "rune-of-wind": {
+            "name": "Rune of Wind",
+            "price": 50,
+            "stock": 1
+          },
+          "rune-of-frost": {
+            "name": "Rune of Frost",
+            "price": 50,
+            "stock": 1
+          },
+          "rune-of-rainstorm": {
+            "name": "Rune of Rainstorm",
+            "price": 50,
+            "stock": 1
+          },
+          "rune-of-hell": {
+            "name": "Rune of Hell",
+            "price": 300,
+            "stock": 1
+          },
+          "rune-of-galaxy": {
+            "name": "Rune of Galaxy",
+            "price": 375,
+            "stock": 1
+          },
+          "rune-of-corruption": {
+            "name": "Rune of Corruption",
+            "price": 450,
+            "stock": 1
+          },
+          "rune-of-nothing": {
+            "name": "Rune of Nothing",
+            "price": 650,
+            "stock": 1
+          },
+          "rune-of-everything": {
+            "name": "Rune of Everything",
+            "price": 3000,
+            "stock": 1
+          }
+        }
+      }
+    }
+  }
+}
